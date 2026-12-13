@@ -1,0 +1,13 @@
+# Maven
+target/
+# IntelliJ
+.idea/
+*.iml
+out/
+# Generated reports
+exports/*.csv
+# OS
+.DS_Store
+Thumbs.db
+# Local credentials - uncomment if you publish the project publicly
+# src/main/resources/database.properties
